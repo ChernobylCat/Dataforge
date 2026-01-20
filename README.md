@@ -1,11 +1,15 @@
-# DataForge: High-Performance Ingestion Pipeline
+﻿# Dataforge
+
+> Dataforge - Unified data pipeline orchestration platform (Polyglot services).
+
+---
 
 DataForge is a distributed system for ingesting, extracting, and chunking documents (PDF, DOCX) for LLM RAG applications.
 
 ## Project Structure
 
-- **`worker/`**: Rust-based extraction engine using `pdfium-render` and `tokio`.
-- **`api/`**: Go-based API Gateway using Echo and Asynq.
+- **`worker/`**     : Rust-based extraction engine using `pdfium-render` and `tokio`.
+- **`api/`**        : Go-based API Gateway using Echo and Asynq.
 
 ## Prerequisites
 
@@ -52,3 +56,8 @@ curl -X POST -F "file=@/path/to/document.pdf" \
 ```bash
 curl http://localhost:8080/api/v1/jobs/{job_id}
 ```
+
+## 📄 License
+MIT
+
+
